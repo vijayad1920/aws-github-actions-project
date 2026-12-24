@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A modern AWS DevOps project showcase, from version control to cloud delivery.">
+  <title>CloudPath | AWS DevOps</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="CloudPath home"><span class="brand-icon">C</span>cloudpath<span class="brand-period">.</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <a class="header-cta" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero content-width" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> AWS DEVOPS PROJECT</p>
+        <h1>Ship with confidence.<br><span>Scale with purpose.</span></h1>
+        <p class="hero-description">A practical cloud delivery foundation that brings your code, automation, and AWS services together.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#about">Explore the project <span aria-hidden="true">→</span></a><a class="quiet-link" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-proof"><div class="proof-icon" aria-hidden="true">✓</div><p><strong>Built around good practices</strong><br><span>Automation · Security · Clarity</span></p></div>
+      </div>
+      <div class="hero-visual" aria-label="Illustration of a cloud delivery workflow">
+        <div class="visual-glow"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="cloud-core"><span class="cloud-symbol">☁</span><span class="core-label">CLOUD<br>DELIVERY</span></div>
+        <div class="orbit-node node-git"><span>⌘</span><small>GIT</small></div><div class="orbit-node node-actions"><span>▶</span><small>ACTIONS</small></div><div class="orbit-node node-aws"><span>↗</span><small>AWS</small></div>
+        <div class="visual-caption"><span class="caption-line"></span> FROM COMMIT TO CLOUD</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO DISCOVER</a>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="content-width about-layout">
+        <div class="about-intro"><p class="eyebrow">ABOUT THE PROJECT</p><h2>Good delivery starts<br>with a <span>clear foundation.</span></h2><p>CloudPath is a starter project for understanding how source control, automated workflows, and cloud services can work together.</p><a href="#contact" class="text-link">Connect about the project <span aria-hidden="true">→</span></a></div>
+        <div class="about-details">
+          <article class="detail-card"><span class="detail-number">01</span><div class="detail-icon icon-green">⌘</div><h3>Organized source</h3><p>Use Git and GitHub to track code changes and collaborate with a clear history.</p></article>
+          <article class="detail-card"><span class="detail-number">02</span><div class="detail-icon icon-orange">▶</div><h3>Reliable automation</h3><p>Use GitHub Actions to run repeatable checks and delivery steps on code updates.</p></article>
+          <article class="detail-card"><span class="detail-number">03</span><div class="detail-icon icon-blue">↗</div><h3>Cloud ready</h3><p>Plan around EC2, S3, and VPC, with Secrets Manager for sensitive values.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="content-width contact-layout">
+        <div><p class="eyebrow">CONTACT</p><h2>Have a project<br>in <span>mind?</span></h2><p class="contact-copy">Use the form to share a note or ask a question about this AWS DevOps project.</p><div class="contact-detail"><span class="contact-mark">✳</span><span>Let’s build something dependable.</span></div></div>
+        <form class="contact-form" id="contact-form">
+          <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Jane Smith" autocomplete="name" required>
+          <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="jane@example.com" autocomplete="email" required>
+          <label for="message">Your message</label><textarea id="message" name="message" rows="4" placeholder="Tell me a little about what you have in mind..." required></textarea>
+          <button class="button button-primary submit-button" type="submit">Send a message <span aria-hidden="true">→</span></button>
+          <p class="form-note" id="form-note" aria-live="polite">This demo form does not send or store your information.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-icon">C</span>cloudpath<span class="brand-period">.</span></a><span>Cloud DevOps, made clear.</span><a href="#home" class="back-top">Back to top ↑</a></footer>
+</body>
+</html>
